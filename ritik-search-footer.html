@@ -1,0 +1,98 @@
+<!-- Property Search Section -->
+<section class="search-section" aria-labelledby="search-title">
+  <div class="search-panel">
+
+    <div class="search-top">
+      <h2 class="search-heading" id="search-title">Find your perfect property</h2>
+      <div class="search-tabs" role="group" aria-label="Listing type">
+        <button type="button" data-action="mode" data-mode="buy" aria-pressed="true">Buy</button>
+        <button type="button" data-action="mode" data-mode="rent" aria-pressed="false">Rent</button>
+      </div>
+    </div>
+
+    <form id="search-form" class="search-grid" novalidate>
+      <div class="input-group">
+        <label for="location">Location</label>
+        <input type="text" id="location" placeholder="City or locality, e.g. Agra" autocomplete="off">
+      </div>
+      <div class="input-group">
+        <label for="propertyType">Property type</label>
+        <select id="propertyType">
+          <option value="">Any type</option>
+          <option>House</option>
+          <option>Apartment</option>
+          <option>Villa</option>
+          <option>Plot</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label for="budget">Budget</label>
+        <select id="budget">
+          <option value="">Any budget</option>
+          <option value="0-10">Below ₹10 Lakh</option>
+          <option value="10-30">₹10 – ₹30 Lakh</option>
+          <option value="30-50">₹30 – ₹50 Lakh</option>
+          <option value="50-9999">Above ₹50 Lakh</option>
+        </select>
+      </div>
+      <div class="search-actions">
+        <button type="submit" class="btn btn-primary">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          Search
+        </button>
+        <button type="reset" class="btn btn-ghost" id="reset-search">Reset</button>
+      </div>
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER START -->
+<!-- Footer Section (always last on the page) -->
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home"><span>Home<span class="accent">Nest.</span></span></a>
+        <p>Your dream home is just a search away.</p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Cities</h3>
+        <ul>
+          <li><a href="#properties" data-city="Mathura">Mathura</a></li>
+          <li><a href="#properties" data-city="Agra">Agra</a></li>
+          <li><a href="#properties" data-city="Delhi">Delhi</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:homenest@example.com">homenest@example.com</a></li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 HomeNest. All rights reserved.</span>
+      <a class="to-top" href="#home">
+        Back to top
+        <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+      </a>
+    </div>
+
+  </div>
+</footer>
